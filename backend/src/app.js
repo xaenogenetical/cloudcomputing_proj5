@@ -9,7 +9,7 @@ app.use(cors());
 app.use(express.json());
 
 app.use("/auth", authRoutes);
-app.use("/", publicRoutes);
-app.use("/", listings);
+app.use("/public", publicRoutes);
+app.use("/listings", listings);
 
-module.exports(app);
+module.exports = app;
